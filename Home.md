@@ -1,7 +1,7 @@
 # Consolidated Benchmark Results
 Test Number: Single Copy: Multiple Copies
 
-## unixbench-test.sh
+## unixbench-tests.sh
 
 **pid1**  
 _Desktop_  
@@ -46,6 +46,6 @@ Coming soon
 7:1709.5:5105.7  
 8:1778.3:5130.3  
 
-## xz-test.sh
+## xz-tests.sh
 
 **pid1**
