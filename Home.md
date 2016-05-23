@@ -46,17 +46,17 @@ Coming soon
 7:1709.5:5105.7  
 8:1778.3:5130.3  
 
-## xz-tests.sh
+## xz-tests.sh  
 
 Test Number : Compression : Decompression
 
-**pid1**
+**pid1**  
 _Desktop_  
-1:
-2:
-3:
-4:
-5:
-6:
-7:
-8:
+1:  
+2:  
+3:  
+4:  
+5:  
+6:  
+7:  
+8:  
