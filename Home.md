@@ -85,15 +85,15 @@ _Desktop_
 
 ## ffmpeg-tests.sh  
 
-Test Number : utime
+Test Number:utime
 
 **lssjbrolli**
 _laptop_
-1 : utime=9.070s
-2 : utime=9.467s
-3 : utime=9.233s
-4 : utime=9.227s
-5 : utime=8.910s
-6 : utime=9.087s
-7 : utime=8.930s
-8 : utime=9.637s
+1:9.070s
+2:9.467s
+3:9.233s
+4:9.227s
+5:8.910s
+6:9.087s
+7:8.930s
+8:9.637s
