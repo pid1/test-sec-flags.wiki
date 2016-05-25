@@ -88,9 +88,9 @@ _Desktop_
 Test Number : utime
 
 **lssjbrolli**
-(laptop)
-1. utime=9.070s
-2. utime=9.467s
+_laptop_
+1 : utime=9.070s
+2 : utime=9.467s
 3 : utime=9.233s
 4 : utime=9.227s
 5 : utime=8.910s
