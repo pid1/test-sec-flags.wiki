@@ -81,3 +81,19 @@ _Desktop_
 6:2m58.092s:0m4.641s  
 7:2m45.177s:0m4.528s  
 8:2m46.694s:0m4.528s  
+
+
+## ffmpeg-tests.sh  
+
+Test Number : utime
+
+**lssjbrolli**
+(laptop)
+1 : utime=9.070s
+2 : utime=9.467s
+3 : utime=9.233s
+4 : utime=9.227s
+5 : utime=8.910s
+6 : utime=9.087s
+7 : utime=8.930s
+8 : utime=9.637s
