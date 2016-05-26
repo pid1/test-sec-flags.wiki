@@ -56,6 +56,11 @@ Coming soon
 7. 2496.3:5669.2  
 8. 2492.9:5651.2  
 
+**lssjbrolli**
+_laptop_
+1. 1701.1:4455.1  
+2. 1712.7:4471.1
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
