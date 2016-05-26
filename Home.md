@@ -97,17 +97,17 @@ _Desktop_
 
 Test Number:utime
 
-**lssjbrolli**
-_laptop_
+**lssjbrolli**  
+_laptop_  
 
-1 : 9.070s
-2 : 9.467s
-3 : 9.233s
-4 : 9.227s 
-5 : 8.910s
-6 : 9.087s
-7 : 8.930s
-8 : 9.637s
+1 : 9.070s  
+2 : 9.467s  
+3 : 9.233s  
+4 : 9.227s  
+5 : 8.910s  
+6 : 9.087s  
+7 : 8.930s  
+8 : 9.637s  
 
 **gee**  
 _Desktop_  
