@@ -23,7 +23,23 @@ _Desktop Run 2_
 7:1999.1:5098.6  
 8:1993.6:5104.4  
 _Laptop_  
-Coming soon  
+unixbench-test1-2016-05-26.07:48:43:System Benchmarks Index Score                                        1308.4
+unixbench-test1-2016-05-26.07:48:43:System Benchmarks Index Score                                        2400.0
+unixbench-test2-2016-05-26.08:45:10:System Benchmarks Index Score                                        1314.1
+unixbench-test2-2016-05-26.08:45:10:System Benchmarks Index Score                                        2398.3
+unixbench-test3-2016-05-26.09:41:38:System Benchmarks Index Score                                        1312.0
+unixbench-test3-2016-05-26.09:41:38:System Benchmarks Index Score                                        2397.6
+unixbench-test4-2016-05-26.10:38:06:System Benchmarks Index Score                                        1315.7
+unixbench-test4-2016-05-26.10:38:06:System Benchmarks Index Score                                        2386.4
+unixbench-test5-2016-05-26.11:34:35:System Benchmarks Index Score                                        1341.5
+unixbench-test5-2016-05-26.11:34:35:System Benchmarks Index Score                                        2441.5
+unixbench-test6-2016-05-26.12:30:55:System Benchmarks Index Score                                        1338.5
+unixbench-test6-2016-05-26.12:30:55:System Benchmarks Index Score                                        2439.1
+unixbench-test7-2016-05-26.13:27:17:System Benchmarks Index Score                                        1336.1
+unixbench-test7-2016-05-26.13:27:17:System Benchmarks Index Score                                        2443.7
+unixbench-test8-2016-05-26.14:23:40:System Benchmarks Index Score                                        1336.7
+unixbench-test8-2016-05-26.14:23:40:System Benchmarks Index Score                                        2429.7
+
 
 **sudokode**  
 1. 917.2:2247.7  
