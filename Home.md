@@ -218,6 +218,24 @@ _QEMU/KVM_
 6:9.077s  
 7:9.143s  
 8:9.067s  
+__Laptop__
+xz-test1-compress-2016-05-26.15:20:56:real	4m30.847s
+xz-test1-decompress-2016-05-26.15:25:27:real	0m6.597s
+xz-test2-compress-2016-05-26.15:25:54:real	4m30.842s
+xz-test2-decompress-2016-05-26.15:30:25:real	0m6.925s
+xz-test3-compress-2016-05-26.15:30:52:real	4m29.696s
+xz-test3-decompress-2016-05-26.15:35:22:real	0m6.557s
+xz-test4-compress-2016-05-26.15:35:49:real	4m29.785s
+xz-test4-decompress-2016-05-26.15:40:18:real	0m6.582s
+xz-test5-compress-2016-05-26.15:40:45:real	4m29.068s
+xz-test5-decompress-2016-05-26.15:45:14:real	0m6.736s
+xz-test6-compress-2016-05-26.15:45:41:real	4m29.785s
+xz-test6-decompress-2016-05-26.15:50:11:real	0m6.575s
+xz-test7-compress-2016-05-26.15:50:38:real	4m30.787s
+xz-test7-decompress-2016-05-26.15:55:09:real	0m6.558s
+xz-test8-compress-2016-05-26.15:55:36:real	4m35.867s
+xz-test8-decompress-2016-05-26.16:00:12:real	0m6.566s
+
 
 **lssjbrolli**  
 _laptop_  
