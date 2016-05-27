@@ -256,18 +256,15 @@ _QEMU/KVM_
 6:9.077s  
 7:9.143s  
 8:9.067s  
-__Laptop__
-
-
-ffmpeg-test1-2016-05-26.16:06:36:bench: utime=10.627s
-ffmpeg-test2-2016-05-26.16:12:24:bench: utime=10.677s
-ffmpeg-test3-2016-05-26.16:18:16:bench: utime=10.700s
-ffmpeg-test4-2016-05-26.16:24:09:bench: utime=10.803s
-ffmpeg-test5-2016-05-26.16:30:03:bench: utime=10.703s
-ffmpeg-test6-2016-05-26.16:35:57:bench: utime=10.793s
-ffmpeg-test7-2016-05-26.16:41:51:bench: utime=10.717s
-ffmpeg-test8-2016-05-26.16:47:47:bench: utime=10.650s
-
+_Laptop_  
+1:10.627s  
+2:10.677s  
+3:10.700s  
+4:10.803s  
+5:10.703s  
+6:10.793s  
+7:10.717s  
+8:10.650s  
 
 **lssjbrolli**  
 _laptop_  
