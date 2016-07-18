@@ -486,7 +486,7 @@ Laptop
 8:11.137s  
 
 **jelly**
-_Work laptop (i5-2410M)_
+_Work laptop (i5-2410M)_  
 1:12.277s  
 2:12.680s  
 3:13.100s  
