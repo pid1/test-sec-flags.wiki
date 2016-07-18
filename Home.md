@@ -239,7 +239,7 @@ _Slow desktop_
 8:331.0:1140.8  
  
 **daavve** 
-_Desktop _Desktop (x86_64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_ 
+_Desktop (x86_64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_ 
 1:970.3:2382.2 
 2:966.2:2342.9 
 3:962.0:2335.0 
