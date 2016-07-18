@@ -239,7 +239,7 @@ _Slow desktop_
 8:331.0:1140.8  
 
 **daavve**
-_Desktop (x86-64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_
+_Desktop x86-64, Intel Core2 Quad  CPU   Q9450   2.66GHz_
 1:970.3:2382.2
 2:966.2:2342.9
 3:962.0:2335.0
@@ -248,7 +248,7 @@ _Desktop (x86-64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_
 6:966.2:2381.1
 7:969.6:2355.9
 8:968.1:2332.4
-_Laptop (i686,  Intel(R) Atom(TM)  CPU    N270  @ 1.60GHz)_
+_Laptop i686,  Intel Atom  CPU    N270   1.60GHz_
 1:215.5:280.7
 2:213.6:278.6
 3:211.0:270.4
@@ -257,7 +257,7 @@ _Laptop (i686,  Intel(R) Atom(TM)  CPU    N270  @ 1.60GHz)_
 6:169.2:189.5
 7:164.9:188.9
 8:158.8:187.5
-_Server (x86-64, Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz, VPS openvz, 4 cores fully available)_
+_Server x86-64, Intel Xeon CPU E5-2630 v3  2.40GHz, VPS openvz, 4 cores fully available_
 1:1218.2:2936.5
 2:1218.8:2895.0
 3:1214.3:2932.2
@@ -507,7 +507,7 @@ _Slow desktop_
 8:10m28.153s:0m11.058s  
 
 **daavve**
-_Desktop (x86-64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_
+_Desktop x86-64, Intel Core2 Quad  CPU   Q9450   2.66GHz_
 1:5m25.676s:0m8.009s
 2:5m26.952s:0m8.083s
 3:5m25.078s:0m8.041s
@@ -516,7 +516,7 @@ _Desktop (x86-64, Intel(R) Core(TM)2 Quad  CPU   Q9450  @ 2.66GHz)_
 6:5m25.125s:0m8.006s
 7:5m25.762s:0m8.010s
 8:5m24.918s:0m8.015s
-_Laptop (i686,  Intel(R) Atom(TM)  CPU    N270  @ 1.60GHz)_
+_Laptop i686,  Intel Atom  CPU    N270   1.60GHz_
 1:35m59.255s:0m45.791s
 2:35m51.363s:0m46.071s
 3:35m52.009s:0m45.695s
@@ -525,7 +525,7 @@ _Laptop (i686,  Intel(R) Atom(TM)  CPU    N270  @ 1.60GHz)_
 6:36m3.524s:0m45.821s
 7:35m54.892s:0m47.398s
 8:35m58.072s:0m47.538s
-_Server (x86-64, Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz, VPS openvz, 4 cores fully available)_
+_Server x86-64, Intel Xeon CPU E5-2630 v3 2.40GHz, VPS openvz, 4 cores fully available_
 1:4m50.124s:0m7.410s
 2:4m50.478s:0m7.368s
 3:5m14.644s:0m7.300s
