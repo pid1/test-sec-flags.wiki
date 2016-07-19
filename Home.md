@@ -45,7 +45,7 @@ _QEMU/KVM_
 8:2051.9:4872.4  
 
 **shibumi**  
-Lenovo G575 (Arch Linux 32Bit)  
+Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)  
 1. 289.3:635.4  
 2. 287.0:631.0  
 3. 284.8:624.7  
@@ -383,6 +383,17 @@ _Server (x86_64, Atom D525)_
 
 Test Number : Compression : Decompression
 
+**shibumi**  
+Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)  
+1. 16m19.544s:0m21.499s  
+2. 16m27.044s:0m21.659s  
+3. 16m28.884s:0m21.607s  
+4. 16m26.307s:0m21.655s  
+5. 16m26.468s:0m21.773s  
+6. 16m32.765s:0m21.556s  
+7. 16m17.944s:0m22.184s  
+8. 16m33.993s:0m22.402s  
+ 
 **kozaki**
 
 _Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz  ondemand)_  
