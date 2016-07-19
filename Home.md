@@ -303,8 +303,8 @@ _Netbook (AMD C-60 800MHz)_
 7. 240.9:422.1   
 8. 235.7:422.9   
 
-**PapaNappa**
-_Laptop (T530 x64)_
+**PapaNappa**    
+_Laptop (T530 x64)_    
 1:1977.5:4112.0    
 2:1964.9:4094.6    
 3:1968.0:4103.8    
@@ -608,8 +608,8 @@ _Netbook (AMD C-60 800MHz)_
 7:22m48.560s:0m35.593s   
 8:22m46.357s:0m31.919s   
 
-**PapaNappa**
-_Laptop (T530 x64)_
+**PapaNappa**    
+_Laptop (T530 x64)_    
 1:4m14.037s:0m6.190s    
 2:4m15.523s:0m6.253s    
 3:4m13.372s:0m6.643s    
