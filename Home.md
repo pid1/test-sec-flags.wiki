@@ -321,6 +321,18 @@ _Laptop (T530 x64)_
 
 Test Number : Compression : Decompression
 
+**kozaki**
+
+_Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz  ondemand)_  
+ 21m35.108s:0m25.830s  
+ 21m27.123s:0m26.370s  
+ 21m32.143s:0m25.878s  
+ 21m25.571s:0m26.445s  
+ 21m34.314s:0m26.371s  
+ 21m37.906s:0m26.379s  
+ 21m30.138s:0m27.196s  
+ 21m37.250s:0m27.212s  
+
 **pid1**  
 _Desktop_  
 1:3m43.276s:0m5.647s  
