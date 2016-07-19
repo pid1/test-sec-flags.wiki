@@ -645,7 +645,8 @@ _Laptop (T530 x64)_
 7:4m12.729s:0m6.209s    
 8:4m20.109s:0m6.307s   
 
-**Phenitei**
+**Phenitei**  
+_Laptop (Vaio SVS131290X)_  
 1:4m50.298s:0m6.734s  
 2:4m51.086s:0m6.799s  
 3:4m50.150s:0m6.740s  
