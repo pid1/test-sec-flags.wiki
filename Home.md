@@ -401,6 +401,17 @@ _Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_
 7:1415.5:2627.6  
 8:1412.2:2633.5  
 
+**piernov**  
+_Laptop (Asus 1201NL — Atom N270 — i686)_  
+1:250.3:345.1  
+2:250.0:346.1  
+3:245.5:336.7  
+4:244.2:336.4  
+5:244.7:335.4  
+6:246.3:338.0  
+7:247.8:338.5  
+8:245.0:337.9
+  
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
