@@ -379,6 +379,17 @@ _Server (x86_64, Atom D525)_
 7:343.1:654.2  
 8:341.9:655.2  
 
+**trileg**
+_VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
+1:748.8:1659.0  
+2:720.9:1661.8  
+3:754.1:1613.3  
+4:807.6:1576.7  
+5:844.5:1606.2  
+6:761.5:1599.6  
+7:772.5:1645.9  
+8:798.7:1536.8  
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
