@@ -769,6 +769,17 @@ _Server (x86_64, Atom D525)_
 7:18m28.681s:0m19.799s  
 8:18m47.443s:0m20.320s  
 
+**trileg**  
+_VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_  
+1:7m52.679s:0m12.137s  
+2:7m54.411s:0m12.536s  
+3:8m6.093s:0m14.740s  
+4:7m44.427s:0m13.931s  
+5:7m59.072s:0m13.680s  
+6:8m0.278s:0m16.147s  
+7:8m0.356s:0m13.426s  
+8:7m54.417s:0m14.476s  
+
 ## ffmpeg-tests.sh  
 
 Test Number:utime
