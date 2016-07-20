@@ -390,6 +390,17 @@ _VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
 7:772.5:1645.9  
 8:798.7:1536.8  
 
+**twoertwein**  
+_Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_  
+1:1394.1:2566.7  
+2:1389.7:2588.6  
+3:1382.4:2571.6  
+4:1381.1:2568.3  
+5:1416.0:2645.4  
+6:1408.7:2614.2  
+7:1415.5:2627.6  
+8:1412.2:2633.5  
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -779,6 +790,17 @@ _VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
 6:8m0.278s:0m16.147s  
 7:8m0.356s:0m13.426s  
 8:7m54.417s:0m14.476s  
+
+**twoertwein**  
+_Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_  
+1:5m0.647s:0m7.955s  
+2:4m59.237s:0m7.658s  
+3:5m0.927s:0m7.642s  
+4:5m0.205s:0m7.664s  
+5:5m1.046s:0m7.675s  
+6:5m2.005s:0m7.646s  
+7:4m59.796s:0m7.638s  
+8:5m2.932s:0m7.646s  
 
 ## ffmpeg-tests.sh  
 
