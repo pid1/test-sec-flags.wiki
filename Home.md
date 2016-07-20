@@ -813,6 +813,17 @@ _Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_
 7:4m59.796s:0m7.638s  
 8:5m2.932s:0m7.646s  
 
+**piernov**  
+_Laptop (Asus 1201NL — Atom N270 — i686)_    
+1:22m3.418s:0m25.982s  
+2:22m0.418s:0m26.052s  
+3:22m0.968s:0m25.889s  
+4:22m2.788s:0m26.052s  
+5:21m58.369s:0m25.949s  
+6:22m3.720s:0m26.049s  
+7:21m59.388s:0m26.686s  
+8:22m3.610s:0m26.695s  
+
 ## ffmpeg-tests.sh  
 
 Test Number:utime
