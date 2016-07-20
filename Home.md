@@ -6,6 +6,8 @@ When adding new results, please remember to end each line with two or more space
 
 ## unixbench-tests.sh
 
+`grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
+
 **pid1**  
 _Desktop_  
 1. 2091.0:5559.6  
@@ -411,7 +413,18 @@ _Laptop (Asus 1201NL — Atom N270 — i686)_
 6:246.3:338.0  
 7:247.8:338.5  
 8:245.0:337.9
-  
+
+**qguv**  
+_Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_  
+1:1527.2:4269.2  
+2:1531.4:4283.3  
+3:1528.1:4275.9  
+4:1525.4:4267.8  
+5:1537.8:4285.5  
+6:1532.3:4279.9  
+7:1539.7:4283.0  
+8:1542.3:4274.6
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
