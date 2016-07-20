@@ -416,6 +416,8 @@ _Laptop (Asus 1201NL — Atom N270 — i686)_
 
 Test Number : Compression : Decompression
 
+`cd results; grep real xz-test* | sed -e 's:[^0-9ms.-\t]::g' -e 's:^s::' -e 's;mss[^\t]\+\t;:;'`
+
 **shibumi**  
 Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)  
 1. 16m19.544s:0m21.499s  
@@ -823,6 +825,17 @@ _Laptop (Asus 1201NL — Atom N270 — i686)_
 6:22m3.720s:0m26.049s  
 7:21m59.388s:0m26.686s  
 8:22m3.610s:0m26.695s  
+
+**qguv**
+_Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_
+1:3m17.395s:0m5.194s  
+2:3m18.356s:0m5.192s  
+3:3m17.326s:0m5.197s  
+4:3m18.574s:0m5.193s  
+5:3m17.935s:0m5.233s  
+6:3m20.397s:0m5.198s  
+7:3m18.406s:0m5.215s  
+8:3m20.489s:0m5.189s  
 
 ## ffmpeg-tests.sh  
 
