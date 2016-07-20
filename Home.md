@@ -826,8 +826,8 @@ _Laptop (Asus 1201NL — Atom N270 — i686)_
 7:21m59.388s:0m26.686s  
 8:22m3.610s:0m26.695s  
 
-**qguv**
-_Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_
+**qguv**  
+_Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_  
 1:3m17.395s:0m5.194s  
 2:3m18.356s:0m5.192s  
 3:3m17.326s:0m5.197s  
