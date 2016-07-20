@@ -379,8 +379,8 @@ _Server (x86_64, Atom D525)_
 7:343.1:654.2  
 8:341.9:655.2  
 
-**trileg**
-_VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
+**trileg**  
+_VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_  
 1:748.8:1659.0  
 2:720.9:1661.8  
 3:754.1:1613.3  
