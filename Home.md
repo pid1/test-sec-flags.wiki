@@ -457,8 +457,8 @@ _Laptop (Core i7-5500U, 16GB RAM)_
 7:1773.6:3345.2 
 8:1773.9:3334.0 
 
-**showermat**
-(Core i5@3.2GHz, 4GB RAM)
+**showermat**  
+(Core i5@3.2GHz, 4GB RAM)  
 1:1499.6:3322.9  
 2:1753.3:3339.8  
 3:1665.9:3242.1  
@@ -915,8 +915,8 @@ _Laptop (Core i7-5500U, 16GB RAM)_
 7:4m13.358s:0m6.289s 
 8:4m16.966s:0m6.339s
 
-**showermat**
-(Core i5@3.2GHz, 4GB RAM)
+**showermat**  
+(Core i5@3.2GHz, 4GB RAM)  
 1:4m20.892s:0m6.007s  
 2:4m23.926s:0m6.202s  
 3:4m21.716s:0m5.999s  
