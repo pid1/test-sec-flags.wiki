@@ -446,6 +446,17 @@ _Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_
 7:587.1:1242.3  
 8:586.9:1239.6  
 
+**automat0n**
+_Laptop (Core i7-5500U, 16GB RAM)_
+1:1797.5:2658.6 
+2:874.3:1699.6 
+3:990.3:3091.7 
+4:1414.9:3240.4 
+5:1789.4:3331.1 
+6:1778.9:3365.7 
+7:1773.6:3345.2 
+8:1773.9:3334.0 
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -880,7 +891,17 @@ _Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_
 6:9m37.418s:0m15.604s  
 7:9m34.780s:0m15.708s  
 8:9m42.012s:0m15.565s  
-  
+
+**automat0n**
+_Laptop (Core i7-5500U, 16GB RAM)_
+1:4m13.732s:0m6.366s 
+2:4m14.269s:0m6.312s 
+3:4m13.435s:0m6.343s 
+4:4m13.081s:0m6.342s 
+5:4m10.916s:0m6.333s 
+6:4m14.514s:0m6.266s 
+7:4m13.358s:0m6.289s 
+8:4m16.966s:0m6.339s
 
 ## ffmpeg-tests.sh  
 
