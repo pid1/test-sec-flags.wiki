@@ -8,6 +8,17 @@ When adding new results, please remember to end each line with two or more space
 
 `grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
+**kozaki**  
+_Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_                      
+1: 221.4: 335.7                                                                  
+2: 217.6: 330.9                                                                  
+3: 212.5: 323.1                                                                  
+4: 213.4: 321.5                                                                  
+5: 208.0: 322.3                                                                  
+6: 209.8: 322.5                                                                  
+7: 211.2: 322.2                                                                  
+8: 209.0: 323.5   
+
 **pid1**  
 _Desktop_  
 1. 2091.0:5559.6  
@@ -454,15 +465,15 @@ Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)
  
 **kozaki**
 
-_Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz  ondemand)_  
- 21m35.108s:0m25.830s  
- 21m27.123s:0m26.370s  
- 21m32.143s:0m25.878s  
- 21m25.571s:0m26.445s  
- 21m34.314s:0m26.371s  
- 21m37.906s:0m26.379s  
- 21m30.138s:0m27.196s  
- 21m37.250s:0m27.212s  
+_Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_  
+1: 21m35.108s: 0m25.830s                                                         
+2: 21m27.123s: 0m26.370s                                                         
+3: 21m32.143s: 0m25.878s                                                         
+4: 21m25.571s: 0m26.445s                                                         
+5: 21m34.314s: 0m26.371s                                                         
+6: 21m37.906s: 0m26.379s                                                         
+7: 21m30.138s: 0m27.196s                                                         
+8: 21m37.250s: 0m27.212s  
 
 **pid1**  
 _Desktop_  
@@ -874,6 +885,18 @@ _Desktop (Intel Core i5-6500 3.2GHz w/ 4 cores, 16GB DDR4-2400 RAM, SSD)_
 ## ffmpeg-tests.sh  
 
 Test Number:utime
+
+
+**kozaki**  
+_Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_                      
+1: 70.320s                                                                       
+2: 71.707s                                                                       
+3: 70.357s                                                                       
+4: 71.970s                                                                       
+5: 70.337s                                                                       
+6: 72.163s                                                                       
+7: 71.163s                                                                       
+8: 71.407s     
 
 **pid1**  
 _Desktop_  
