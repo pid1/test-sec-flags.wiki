@@ -521,6 +521,18 @@ _Desktop (x86_64, Intel i5 2400)_
 7:786.6:2369.2  
 8:788.5:2369.0  
 
+**woffs**
+_Laptop (i686, Intel Pentium M 1.5GHz)_
+1:484.2  
+2:486.1  
+3:480.5  
+4:478.3  
+5:479.4  
+6:476.8  
+7:481.5  
+8:478.9  
+
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -1020,6 +1032,17 @@ _Desktop (x86_64, Intel i5 2400)_
 7:3m53.774s:0m6.344s  
 8:3m57.123s:0m6.148s  
 
+**woffs**
+_Laptop (i686, Intel Pentium M 1.5GHz)_
+1:13m57.976s:0m19.109s  
+2:13m32.730s:0m18.823s  
+3:13m30.489s:0m18.773s  
+4:13m32.095s:0m18.958s  
+5:13m31.745s:0m18.706s  
+6:13m34.168s:0m18.829s  
+7:13m40.240s:0m19.722s  
+8:13m34.513s:0m19.832s  
+
 
 ## ffmpeg-tests.sh  
 
@@ -1348,3 +1371,14 @@ _Desktop (x86_64, Intel i5 2400)_
 6:10.273s  
 7:10.228s  
 8:10.207s  
+
+**woffs**
+_Laptop (i686, Intel Pentium M 1.5GHz)_
+1:41.580s
+2:41.960s
+3:41.790s
+4:41.260s
+5:42.130s
+6:41.950s
+7:41.540s
+8:41.420s
