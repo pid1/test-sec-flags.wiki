@@ -9,7 +9,7 @@ When adding new results, please remember to end each line with two or more space
 `grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
 **r-o-l**  
-_Eeepc (i686, Intel Atom N2600 @ 1.60GHz)_  
+_Eee Pc (i686, Intel Atom N2600 @ 1.60GHz)_  
 1:245.9:540.3  
 2:244.4:537.5  
 3:238.7:529.3  
@@ -562,7 +562,7 @@ Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)
 8. 16m33.993s:0m22.402s  
 
 **r-o-l**   
-_Eeepc (i686, Intel Atom N2600 @ 1.60GHz)_  
+_Eee Pc (i686, Intel Atom N2600 @ 1.60GHz)_  
 1:21m34.379s:0m25.773s  
 2:21m22.024s:0m25.831s  
 3:21m18.535s:0m25.772s  
@@ -1071,7 +1071,7 @@ _Laptop (i686, Intel Pentium M 1.5GHz)_
 Test Number:utime
 
 **r-o-l**  
-_Eeepc (i686, Intel Atom N2600 @ 1.60GHz)_   
+_Eee Pc (i686, Intel Atom N2600 @ 1.60GHz)_   
 1:71.593s  
 2:71.577s  
 3:71.617s  
