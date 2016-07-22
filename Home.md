@@ -479,8 +479,8 @@ _Laptop (Core i7-5500U, 16GB RAM)_
 7:2083.2:6268.6  
 8:2075.9:6235.6  
 
-**tomdom**
-Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)  
+**tomdom**  
+_Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)_  
 1:488.1:843.6  
 2:469.5:799.2  
 3:462.2:765.3  
@@ -960,8 +960,8 @@ _Laptop (Core i7-5500U, 16GB RAM)_
 7:5m18.822s:0m8.480s  
 8:4m58.737s:0m6.856s  
 
-**tomdom**
-Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)  
+**tomdom**  
+_Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)_  
 1:13m42.180s:0m22.429s  
 2:14m15.516s:0m22.693s  
 3:11m7.501s:0m17.889s  
@@ -1271,8 +1271,8 @@ _Laptop (Asus 1201NL — Atom N270 — i686)_
 7:26.320s  
 8:26.313s  
 
-**tomdom**
-Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)  
+**tomdom**  
+_Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)_  
 1: 40.430s  
 2: 40.133s  
 3: 39.740s  
