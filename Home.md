@@ -402,6 +402,15 @@ _VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
 6:761.5:1599.6  
 7:772.5:1645.9  
 8:798.7:1536.8  
+_VPS (32bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_  
+1:767.4:1543.8  
+2:714.0:1529.4  
+3:726.0:1469.5  
+4:755.1:1485.9  
+5:746.3:1519.3  
+6:771.6:1499.2  
+7:687.9:1498.7  
+8:728.0:1448.0  
 
 **twoertwein**  
 _Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_  
@@ -892,6 +901,15 @@ _VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
 6:8m0.278s:0m16.147s  
 7:8m0.356s:0m13.426s  
 8:7m54.417s:0m14.476s  
+_VPS (32bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_  
+1:9m34.527s:0m18.727s    
+2:9m26.950s:0m33.485s  
+3:9m16.360s:0m20.187s  
+4:9m26.876s:0m20.511s  
+5:9m23.939s:0m17.182s  
+6:9m18.130s:0m20.321s  
+7:9m17.818s:0m20.038s  
+8:9m39.590s:0m20.110s  
 
 **twoertwein**  
 _Laptop (Intel(R) Core(TM) i5-3317U CPU @ 1.70GHz)_  
@@ -1257,7 +1275,15 @@ _VPS (64bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_
 6:19.363s  
 7:22.740s  
 8:20.277s  
-
+_VPS (32bit OS, Intel(R) Xeon(R) CPU E5645 @ 2.40GHz, 2Core)_  
+1:23.620s  
+2:21.007s  
+3:23.463s  
+4:20.397s  
+5:21.157s  
+6:21.920s  
+7:19.547s  
+8:18.653s  
 
 **piernov**  
 _Laptop (Asus 1201NL — Atom N270 — i686)_  
