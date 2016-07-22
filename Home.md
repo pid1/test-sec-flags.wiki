@@ -522,7 +522,7 @@ _Desktop (x86_64, Intel i5 2400)_
 8:788.5:2369.0  
 
 **woffs**  
-_Laptop (i686, Intel Pentium M 1.5GHz)_
+_Laptop (i686, Intel Pentium M 1.5GHz)_  
 1:484.2  
 2:486.1  
 3:480.5  
@@ -1033,7 +1033,7 @@ _Desktop (x86_64, Intel i5 2400)_
 8:3m57.123s:0m6.148s  
 
 **woffs**  
-_Laptop (i686, Intel Pentium M 1.5GHz)_
+_Laptop (i686, Intel Pentium M 1.5GHz)_  
 1:13m57.976s:0m19.109s  
 2:13m32.730s:0m18.823s  
 3:13m30.489s:0m18.773s  
