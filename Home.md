@@ -1009,6 +1009,16 @@ _Laptop (i686 - Intel(R) Core(TM)2 Duo CPU T5250)_
 7:13m41.474s:0m23.272s  
 8:13m26.320s:0m20.213s  
 
+**combuster**  
+_Desktop (x86_64, Intel i5 2400)_                      
+1:3m52.845s:0m6.151s  
+2:3m54.058s:0m6.157s  
+3:3m53.623s:0m6.156s  
+4:3m55.330s:0m6.147s  
+5:3m54.662s:0m6.128s  
+6:3m57.174s:0m6.169s  
+7:3m53.774s:0m6.344s  
+8:3m57.123s:0m6.148s  
 
 
 ## ffmpeg-tests.sh  
