@@ -8,6 +8,17 @@ When adding new results, please remember to end each line with two or more space
 
 `grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
+**r-o-l**
+Eeepc (i686, Intel Atom N2600 @ 1.60GHz)
+1:245.9:540.3
+2:244.4:537.5
+3:238.7:529.3
+4:240.5:523.9
+5:240.6:528.3
+6:239.5:527.8
+7:241.2:528.4
+8:241.8:527.9
+
 **kozaki**  
 _Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_                      
 1: 221.4: 335.7                                                                  
@@ -549,7 +560,18 @@ Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)
 6. 16m32.765s:0m21.556s  
 7. 16m17.944s:0m22.184s  
 8. 16m33.993s:0m22.402s  
- 
+
+**r-o-l**
+Eeepc (i686, Intel Atom N2600 @ 1.60GHz)
+1:21m34.379s:0m25.773s
+2:21m22.024s:0m25.831s
+3:21m18.535s:0m25.772s
+4:21m18.951s:0m25.891s
+5:21m22.368s:0m38.862s
+6:21m44.022s:0m33.186s
+7:21m25.737s:0m40.380s
+8:21m21.933s:0m32.655s
+
 **kozaki**
 
 _Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_  
@@ -1048,6 +1070,16 @@ _Laptop (i686, Intel Pentium M 1.5GHz)_
 
 Test Number:utime
 
+**r-o-l**
+Eeepc (i686, Intel Atom N2600 @ 1.60GHz)
+1:71.593s
+2:71.577s
+3:71.617s
+4:70.950s
+5:71.217s
+6:70.893s
+7:71.223s
+8:71.217s
 
 **kozaki**  
 _Laptop  (i686,  Intel Atom CPU N450  @ 1.66GHz)_                      
