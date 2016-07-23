@@ -1094,8 +1094,8 @@ _Laptop (i686, Intel Pentium M 1.5GHz)_
 7:13m40.240s:0m19.722s  
 8:13m34.513s:0m19.832s  
 
-**cyphernix**
-_Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_
+**cyphernix**  
+_Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_  
 1:12m23.600s:0m11.222s  
 2:12m10.779s:0m11.807s  
 3:12m14.154s:0m11.273s  
