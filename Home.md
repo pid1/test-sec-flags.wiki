@@ -8,6 +8,17 @@ When adding new results, please remember to end each line with two or more space
 
 `grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
+**dylon**
+_Workstation (x86_64, Intel Xeon E5-4669 v3 @ 2.10GHz)_
+1:1994.4
+2:1999.1
+3:1996.5
+4:2004.9
+5:1981.3
+6:1961.8
+7:1971.4
+8:1964.1
+
 **r-o-l**  
 _Eee Pc (i686, Intel Atom N2600 @ 1.60GHz)_  
 1:245.9:540.3  
