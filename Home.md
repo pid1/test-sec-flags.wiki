@@ -575,7 +575,7 @@ _Laptop (i686, Intel Pentium M 1.5GHz)_
 8:478.9  
 
 **cyphernix**  
-_Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_ 
+_Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_   
 1:260.6:923.0  
 2:259.5:961.3  
 3:256.7:947.0  
