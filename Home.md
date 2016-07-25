@@ -585,6 +585,19 @@ _Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_
 7:264.4:943.2  
 8:273.0:846.2  
 
+
+**gc**  
+_Laptop (Lenovo X60s i686 - Intel(R) Core(TM) Duo CPU L2500 @ 1.83GHz)_  
+1:473.2:819.7  
+2:486.5:868.7  
+3:462.5:811.6  
+4:461.2:797.6  
+5:465.4:795.9  
+6:470.4:794.6  
+7:461.5:797.3  
+8:457.5:794.8  
+
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -1136,6 +1149,18 @@ _Laptop (x86_64 Intel(R) Pentium(R) CPU  N3700  @ 1.60GHz)_
 6:11m33.001s:0m12.055s  
 7:12m12.490s:0m11.254s  
 8:11m43.914s:0m11.103s  
+
+**gc**  
+_Laptop (Lenovo X60s i686 - Intel(R) Core(TM) Duo CPU L2500 @ 1.83GHz)_  
+1:11m33.183s:0m16.702s  
+2:11m19.184s:0m16.845s  
+3:11m32.020s:0m16.138s  
+4:11m20.099s:0m16.522s  
+5:11m32.021s:0m18.778s  
+6:11m29.769s:0m16.239s  
+7:11m34.634s:0m18.380s  
+8:11m17.507s:0m16.896s  
+
 
 ## ffmpeg-tests.sh  
 
