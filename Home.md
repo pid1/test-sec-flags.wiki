@@ -1552,3 +1552,16 @@ _Netbook (Lenovo s10e, i686, Intel(R) Atom(TM) CPU N270   @ 1.60GHz)_
 7:300.9  
 8:216.3  
 8:298.7  
+
+**xF0E**
+Linux 4.7.0-1-ARCH #1 SMP PREEMPT Mon Jul 25 14:55:59 CEST 2016 x86_64 GNU/Linux
+Intel(R) Core(TM) i3-4130 CPU @ 3.40GHz
+grep real xz-test* | awk '{print $2}' | awk '!(NR%2){printf(NR/2)":"p":";print$0"  "}{p=$0}'  
+1:5m2.225s:0m6.107s  
+2:5m20.187s:0m6.964s  
+3:5m40.227s:0m6.965s  
+4:5m26.110s:0m5.924s  
+5:5m16.114s:0m6.476s  
+6:4m40.986s:0m5.976s  
+7:4m47.220s:0m5.773s  
+8:4m53.086s:0m5.906s
