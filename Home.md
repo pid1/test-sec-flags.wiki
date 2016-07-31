@@ -1576,3 +1576,23 @@ grep real xz-test* | awk '{print $2}' | awk '!(NR%2){printf(NR/2)":"p":";print$0
 6:4m40.986s:0m5.976s  
 7:4m47.220s:0m5.773s  
 8:4m53.086s:0m5.906s
+
+**reezer**
+Linux cabvo 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux
+Intel(R) Core(TM) i7-3630QM CPU @ 2.40GHz (family: 0x6, model: 0x3a, stepping: 0x9)
+1:1798.4
+1:4551.5
+2:1804.0
+2:4521.1
+3:1804.8
+3:4637.3
+4:1806.0
+4:4625.4
+5:1827.7
+5:4724.1
+6:1831.7
+6:4724.9
+7:1830.4
+7:4707.9
+8:1829.2
+8:4662.8
