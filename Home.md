@@ -624,6 +624,42 @@ Test Number : Compression : Decompression
 
 `cd results; grep real xz-test* | sed -e 's:[^0-9ms.-\t]::g' -e 's:^s::' -e 's;mss[^\t]\+\t;:;'`
 
+**ligro**<br/>
+laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
+Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz<br/>
+1:5m35.707s<br/>
+1:5m24.911s<br/>
+1:0m7.345s<br/>
+1:0m7.587s<br/>
+2:5m27.846s<br/>
+2:5m23.630s<br/>
+2:0m7.655s<br/>
+2:0m7.408s<br/>
+3:5m34.179s<br/>
+3:5m15.868s<br/>
+3:0m8.101s<br/>
+3:0m7.531s<br/>
+4:5m33.510s<br/>
+4:5m23.906s<br/>
+4:0m7.664s<br/>
+4:0m7.355s<br/>
+5:5m28.214s<br/>
+5:5m18.083s<br/>
+5:0m7.294s<br/>
+5:0m7.316s<br/>
+6:5m26.911s<br/>
+6:5m17.138s<br/>
+6:0m7.572s<br/>
+6:0m7.633s<br/>
+7:5m19.782s<br/>
+7:5m23.597s<br/>
+7:0m7.567s<br/>
+7:0m7.202s<br/>
+8:5m6.781s<br/>
+8:5m26.565s<br/>
+8:0m7.075s<br/>
+8:0m7.355s<br/>
+
 **shibumi**  
 Lenovo G575 (Arch Linux 32Bit AMD E-350 Processor)  
 1. 16m19.544s:0m21.499s  
