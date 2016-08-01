@@ -8,6 +8,26 @@ When adding new results, please remember to end each line with two or more space
 
 `grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
+**ligro**<br/>
+laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
+Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz<br/>
+1:1524.9<br/>
+1:3245.3<br/>
+2:1515.9<br/>
+2:3162.9<br/>
+3:1520.0<br/>
+3:3171.0<br/>
+4:1513.6<br/>
+4:3184.0<br/>
+5:1512.7<br/>
+5:3178.6<br/>
+6:1511.5<br/>
+6:2946.7<br/>
+7:1407.8<br/>
+7:2864.4<br/>
+8:1476.0<br/>
+8:2898.2<br/>
+
 **dylon**<br/>
 _Workstation (x86_64, Intel Xeon E5-4669 v3 @ 2.10GHz)_<br/>
 1:1994.4<br/>
@@ -1597,22 +1617,3 @@ Intel(R) Core(TM) i7-3630QM CPU @ 2.40GHz (family: 0x6, model: 0x3a, stepping: 0
 8:1829.2<br/>
 8:4662.8<br/>
 
-**ligro**<br/>
-laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
-Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz<br/>
-1:1524.9<br/>
-1:3245.3<br/>
-2:1515.9<br/>
-2:3162.9<br/>
-3:1520.0<br/>
-3:3171.0<br/>
-4:1513.6<br/>
-4:3184.0<br/>
-5:1512.7<br/>
-5:3178.6<br/>
-6:1511.5<br/>
-6:2946.7<br/>
-7:1407.8<br/>
-7:2864.4<br/>
-8:1476.0<br/>
-8:2898.2<br/>
