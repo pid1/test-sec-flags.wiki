@@ -618,7 +618,7 @@ _Laptop (Lenovo X60s i686 - Intel(R) Core(TM) Duo CPU L2500 @ 1.83GHz)_
 8:457.5:794.8  
 
 **hobindar**  
-_Laptop (AMD A10-5750M APU)_
+_Laptop (AMD A10-5750M APU)_  
 1:598.8  
 1:1191.9  
 2:601.3  
