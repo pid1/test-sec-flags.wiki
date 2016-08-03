@@ -1653,3 +1653,24 @@ Intel(R) Core(TM) i7-3630QM CPU @ 2.40GHz (family: 0x6, model: 0x3a, stepping: 0
 8:1829.2<br/>
 8:4662.8<br/>
 
+
+**vladimiroff**   
+Linux homeplanet 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux   
+Intel(R) Core(TM)2 Duo CPU E8200  @ 2.66GHz
+
+1:1083.7   
+1:1866.5   
+2:1068.2   
+2:1863.7   
+3:1076.7   
+3:1834.5   
+4:1073.2   
+4:1835.1   
+5:1056.8   
+5:1840.6   
+6:1070.6   
+6:1848.6   
+7:1073.2   
+7:1850.5   
+8:1074.7   
+8:1836.6   
