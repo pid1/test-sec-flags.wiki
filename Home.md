@@ -1,13 +1,13 @@
 # Consolidated Benchmark Results
 
+Commands for getting useful results can be found in results/RESULTS.rst
+
 _Note:_
 When adding new results, please remember to end each line with two or more spaces to create a line break.
 
 ## unixbench-tests.sh
 
 Test Number : Single Copy : Multiple Copies
-
-`grep "Index Score" unixbench-test* | sed -e 's:^unixbench-test::' -e 's;-.\+   \+;:;'`
 
 **ligro**<br/>
 laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
@@ -633,8 +633,6 @@ _Laptop (AMD A10-5750M APU)_
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
-
-`cd results; grep real xz-test* | sed -e 's:[^0-9ms.-\t]::g' -e 's:^s::' -e 's;mss[^\t]\+\t;:;'`
 
 **ligro**<br/>
 laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
