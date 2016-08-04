@@ -678,7 +678,7 @@ Intel(R) Core(TM)2 Duo CPU E8200  @ 2.66GHz
 
 
 **mostlyharmlessone**
-_Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @ 3.40GHz)
+Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @ 3.40GHz)
 
 1:2137.3:7389.4  
 2:2073.4:7286.8  
@@ -1319,6 +1319,18 @@ Intel(R) Core(TM) i3-4130 CPU @ 3.40GHz
 6:4m40.986s:0m5.976s  
 7:4m47.220s:0m5.773s  
 8:4m53.086s:0m5.906s  
+
+
+**mostlyharmlessone**
+Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @ 3.40GHz)
+1:3m20.848s:0m5.258s  
+2:3m20.211s:0m5.121s  
+3:3m20.714s:0m5.235s  
+4:3m22.690s:0m5.272s  
+5:3m23.605s:0m5.117s  
+6:3m21.920s:0m5.152s  
+7:3m30.425s:0m6.069s  
+8:3m34.873s:0m5.863s
 
 
 ## ffmpeg-tests.sh  
