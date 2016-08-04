@@ -677,6 +677,18 @@ Intel(R) Core(TM)2 Duo CPU E8200  @ 2.66GHz
 8:1074.7:1836.6  
 
 
+**mostlyharmlessone**
+_Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @ 3.40GHz)
+
+1:2137.3:7389.4  
+2:2073.4:7286.8  
+3:2058.0:7326.2  
+4:2069.4:7301.7  
+5:2072.3:7482.5  
+6:2065.9:7472.3  
+7:2092.2:7467.6  
+8:2071.4:7570.1
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
