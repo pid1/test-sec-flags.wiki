@@ -689,6 +689,18 @@ Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @
 7:2092.2:7467.6  
 8:2071.4:7570.1
 
+** RinCat **
+_Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz
+1:1665.2:4415.2  
+2:1661.7:4440.7  
+3:1662.1:4426.5  
+4:1661.9:4451.5  
+5:1666.8:4536.8  
+6:1659.5:4505.6  
+7:1662.9:4540.9  
+8:1652.4:4521.5  
+
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -1331,6 +1343,17 @@ Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @
 6:3m21.920s:0m5.152s  
 7:3m30.425s:0m6.069s  
 8:3m34.873s:0m5.863s
+
+** RinCat **
+_Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz
+1:3m37.046s:0m5.413s  
+2:3m38.383s:0m5.462s  
+3:3m42.372s:0m5.412s  
+4:3m37.763s:0m5.421s  
+5:3m39.021s:0m5.442s  
+6:3m38.303s:0m5.463s  
+7:3m39.596s:0m5.416s  
+8:3m37.666s:0m5.465s  
 
 
 ## ffmpeg-tests.sh  
