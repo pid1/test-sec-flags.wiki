@@ -690,7 +690,9 @@ Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @
 8:2071.4:7570.1
 
 **RinCat**
+
 _Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz_
+
 1:1665.2:4415.2  
 2:1661.7:4440.7  
 3:1662.1:4426.5  
@@ -1345,7 +1347,9 @@ Workstation (Linux version 4.4.15-2-lts, x86_64 Intel(R) Core(TM) i7-4930K CPU @
 8:3m34.873s:0m5.863s
 
 **RinCat**
+
 _Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz_
+
 1:3m37.046s:0m5.413s  
 2:3m38.383s:0m5.462s  
 3:3m42.372s:0m5.412s  
