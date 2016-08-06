@@ -703,6 +703,7 @@ _Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz_
 8:1652.4:4521.5  
 
 **x-0-r**
+
 _eeeBox 4.6.4-1-ARCH i686 GNU/Linux (Intel(R) Atom(TM) CPU N270 @ 1.60GHz)_
 1:164.0:177.3  
 2:164.7:176.7  
@@ -1371,6 +1372,7 @@ _Laptop Intel(R) Core(TM) i7-4710HQ CPU @ 2.50GHz_
 8:3m37.666s:0m5.465s  
 
 **x-0-r**
+
 _eeeBox 4.6.4-1-ARCH i686 GNU/Linux (Intel(R) Atom(TM) CPU N270 @ 1.60GHz)_
 1:34m44.483s:0m39.401s  
 2:34m52.271s:0m39.454s  
