@@ -1,4 +1,22 @@
-# Consolidated Benchmark Results
+# Parsable Results Compilations
+32 bit
+
+unixbench: https://ptpb.pw/9FCl
+
+ffmpeg: https://ptpb.pw/A8SH
+
+xz: https://ptpb.pw/nVym
+
+
+64 bit
+
+unixbench: https://ptpb.pw/dGDE
+
+ffmpeg: https://ptpb.pw/mNLi
+
+xz: https://ptpb.pw/UtSI
+
+## Consolidated Benchmark Results
 
 Commands for getting useful results can be found in results/RESULTS.rst
 
