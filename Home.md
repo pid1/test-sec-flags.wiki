@@ -1,7 +1,9 @@
 # Parsable Results Compilations
 32 bit
 
-unixbench: https://ptpb.pw/9FCl
+unixbench-singlecore: https://ptpb.pw/fMQ7
+
+unixbench-multicore: 
 
 ffmpeg: https://ptpb.pw/A8SH
 
@@ -10,9 +12,11 @@ xz: https://ptpb.pw/nVym
 
 64 bit
 
-unixbench: https://ptpb.pw/dGDE
+unixbench-singlecore: https://ptpb.pw/M5Nf
 
-ffmpeg: https://ptpb.pw/mNLi
+unixbench-multicore: https://ptpb.pw/2QIs
+
+ffmpeg: https://ptpb.pw/n8kT
 
 xz: https://ptpb.pw/UtSI
 
