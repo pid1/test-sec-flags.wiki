@@ -1,9 +1,12 @@
 # Parsable Results Compilations
+
+All of the following can be calculated with https://ptpb.pw/aVrf except for the xz files. Those will have a calculator available Soon™.
+
 32 bit
 
 unixbench-singlecore: https://ptpb.pw/fMQ7
 
-unixbench-multicore: 
+unixbench-multicore: https://ptpb.pw/pxZu
 
 ffmpeg: https://ptpb.pw/A8SH
 
