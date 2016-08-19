@@ -753,6 +753,18 @@ Denkbrett 4.6.4-1-ARCH x64 (Lenovo T430, Intel(R) Core(TM) i5-3320M CPU @ 2.60GH
 8:1878.4:3685.8
 
 
+**Chromaryu**
+AMD A8-3820 APU (4 Core)
+1:998.2:1996.9
+2:996.7:1980.0
+3:1005.9:1972.8
+4:1002.4:1994.5
+5:1010.8:2017.2
+6:1005.6:1996.8
+7:1004.0:2002.6
+8:1008.9:1990.7
+
+
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
@@ -1432,6 +1444,17 @@ _eeeBox 4.6.4-1-ARCH i686 GNU/Linux (Intel(R) Atom(TM) CPU N270 @ 1.60GHz)_
 7:4m26.869s:0m6.223s
 8:4m22.046s:0m6.264s
 
+
+**Chromaryu**
+APU A8-3820 APU
+1:7m17.375s:0m9.557s
+2:7m25.601s:0m9.248s
+3:7m15.421s:0m9.887s
+4:7m17.554s:0m9.462s
+5:7m20.630s:0m9.240s
+6:7m22.264s:0m9.479s
+7:7m19.972s:0m9.423s
+8:7m20.477s:0m9.712s
 
 
 ## ffmpeg-tests.sh  
