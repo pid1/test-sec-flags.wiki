@@ -774,7 +774,18 @@ _Desktop Linux 4.7.0-1-ARCH #1 SMP PREEMPT_
 6:1907.0:4686.5  
 7:1909.6:4692.1  
 8:1902.9:4719.6  
-
+  
+**wpolitarczyk**  
+Intel(R) Pentium(R) 4 CPU 3.20GHz  
+Linux 4.4.16-1-lts #1 SMP Thu Jul 28 16:41:19 CEST 2016 i686 GNU/Linux   
+1:508.2:562.5  
+2:514.7:547.2  
+3:509.3:535.4  
+4:506.3:538.3  
+5:506.4:562.8  
+6:509.7:543.7  
+7:503.2:562.9  
+8:505.4:567.7  
 
 ## xz-tests.sh  
 
@@ -1478,6 +1489,17 @@ _Desktop Linux 4.7.0-1-ARCH #1 SMP PREEMPT_
 7:3m47.363s:0m5.801s  
 8:3m49.449s:0m5.803s  
 
+**wpolitarczyk** 
+Intel(R) Pentium(R) 4 CPU 3.20GHz  
+Linux 4.4.16-1-lts #1 SMP Thu Jul 28 16:41:19 CEST 2016 i686 GNU/Linux   
+1:10m42.493s:0m17.162s  
+2:10m39.163s:0m16.893s  
+3:10m38.061s:0m17.043s  
+4:10m34.546s:0m16.858s  
+5:10m34.742s:0m16.884s  
+6:10m29.811s:0m16.856s  
+7:10m34.253s:0m17.196s  
+8:10m41.093s:0m19.110s  
 
 ## ffmpeg-tests.sh  
 
