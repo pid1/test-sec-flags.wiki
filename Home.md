@@ -34,6 +34,25 @@ When adding new results, please remember to end each line with two or more space
 
 Test Number : Single Copy : Multiple Copies
 
+**Waifod**<br/>
+Desktop 4.7.2-1-ARCH, I5 4690K 3.50GHz<br/>
+1:2182.7<br/>
+1:5800.9<br/>
+2:2196.2<br/>
+2:5810.8<br/>
+3:2188.2<br/>
+3:5777.5<br/>
+4:2180.1<br/>
+4:5776.0<br/>
+5:2163.8<br/>
+5:5739.2<br/>
+6:2163.5<br/>
+6:5733.9<br/>
+7:2166.9<br/>
+7:5744.1<br/>
+8:2172.6<br/>
+8:5716.6<br/>
+
 **ligro**<br/>
 laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
 Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz<br/>
@@ -801,6 +820,25 @@ GNU/Linux -- 4.4.19-1-lts -- #1 SMP Sat Aug 20 21:58:36 CEST 2016
 ## xz-tests.sh  
 
 Test Number : Compression : Decompression
+
+**Waifod**<br/>
+Desktop 4.7.2-1-ARCH, I5 4690K 3.50GHz<br/>
+1:3m32.088s<br/>
+1:0m5.013s<br/>
+2:3m32.790s<br/>
+2:0m5.000s<br/>
+3:3m24.464s<br/>
+3:0m4.962s<br/>
+4:3m30.131s<br/>
+4:0m5.055s<br/>
+5:3m31.023s<br/>
+5:0m4.999s<br/>
+6:3m30.847s<br/>
+6:0m4.965s<br/>
+7:3m29.064s<br/>
+7:0m4.949s<br/>
+8:3m31.653s<br/>
+8:0m4.956s<br/>
 
 **ligro**<br/>
 laptop 4.6.4-1-ARCH #1 SMP PREEMPT Mon Jul 11 19:12:32 CEST 2016 x86_64 GNU/Linux<br/>
