@@ -816,6 +816,16 @@ GNU/Linux -- 4.4.19-1-lts -- #1 SMP Sat Aug 20 21:58:36 CEST 2016
 7:899.7:1808.3  
 8:898.1:1796.9  
 
+**onexused**<br/>
+laptop i686 4.7.4-1-ARCH, Intel Centrino Duo T2500 2.00GHz<br/>
+1:215.8:343.8<br/>
+2:215.4:343.1<br/>
+3:205.5:304.5<br/>
+4:200.6:304.8<br/>
+5:204.4:324.1<br/>
+6:204.9:324.0<br/>
+7:210.3:324.6<br/>
+8:208.5:330.4<br/>
 
 ## xz-tests.sh  
 
@@ -1560,6 +1570,17 @@ GNU/Linux -- 4.4.19-1-lts -- #1 SMP Sat Aug 20 21:58:36 CEST 2016
 7:6m16.817s:0m8.898s  
 8:6m15.485s:0m8.900s  
 
+**onexused**<br/>
+laptop i686 4.7.4-1-ARCH, Intel Centrino Duo T2500 2.00GHz<br/>
+1:10m43.518s:0m14.814s<br/>
+2:10m30.592s:0m14.153s<br/>
+3:10m23.372s:0m14.239s<br/>
+4:10m34.217s:0m14.111s<br/>
+5:10m22.241s:0m14.113s<br/>
+6:11m21.035s:0m15.981s<br/>
+7:12m13.192s:0m17.236s<br/>
+8:12m43.443s:0m16.340<br/>
+
 ## ffmpeg-tests.sh  
 
 Test Number:utime
@@ -1930,3 +1951,14 @@ _Laptop (AMD A10-5750M APU)_
 6:25.490s  
 7:24.890s  
 8:24.840s  
+
+**onexused**<br/>
+laptop i686 4.7.4-1-ARCH, Intel Centrino Duo T2500 2.00GHz<br/>
+1:29.503s<br/>
+2:29.813s<br/>
+3:32.033s<br/>
+4:28.777s<br/>
+5:29.337s<br/>
+6:29.033s<br/>
+7:29.217s<br/>
+8:29.613s<br/>
