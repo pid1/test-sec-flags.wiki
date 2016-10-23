@@ -1,5 +1,7 @@
-Statistical Results Analysis
+## Statistical Results Analysis
+
 Plaintext Summary: https://ptpb.pw/HIIi
+
 Formatted results and python script for calculation: https://ptpb.pw/XKTg.xz
 
 ## Consolidated Benchmark Results
