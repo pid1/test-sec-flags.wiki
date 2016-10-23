@@ -10,7 +10,9 @@ unixbench-multicore: https://ptpb.pw/pxZu
 
 ffmpeg: https://ptpb.pw/A8SH
 
-xz: https://ptpb.pw/nVym
+xz-compression: https://ptpb.pw/liE6
+
+xz-decompression: https://ptpb.pw/7xSp
 
 
 64 bit
