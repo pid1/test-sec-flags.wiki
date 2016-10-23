@@ -1,29 +1,6 @@
-# Parsable Results Compilations
-
-All of the following can be calculated with https://ptpb.pw/aVrf except for the xz files. Those will have a calculator available Soon™.
-
-32 bit
-
-unixbench-singlecore: https://ptpb.pw/fMQ7
-
-unixbench-multicore: https://ptpb.pw/pxZu
-
-ffmpeg: https://ptpb.pw/A8SH
-
-xz-compression: https://ptpb.pw/liE6
-
-xz-decompression: https://ptpb.pw/7xSp
-
-
-64 bit
-
-unixbench-singlecore: https://ptpb.pw/M5Nf
-
-unixbench-multicore: https://ptpb.pw/2QIs
-
-ffmpeg: https://ptpb.pw/n8kT
-
-xz: https://ptpb.pw/UtSI
+Statistical Results Analysis
+Plaintext Summary: https://ptpb.pw/HIIi
+Formatted results and python script for calculation: https://ptpb.pw/XKTg.xz
 
 ## Consolidated Benchmark Results
 
