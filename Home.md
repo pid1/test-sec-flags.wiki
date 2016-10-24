@@ -2,7 +2,7 @@
 
 Plaintext Summary: https://ptpb.pw/9vC6
 
-Formatted results and python script for calculation: https://ptpb.pw/cIf0
+Formatted results and python script for calculation: https://ptpb.pw/0wWQ.xz
 
 ## Consolidated Benchmark Results
 
