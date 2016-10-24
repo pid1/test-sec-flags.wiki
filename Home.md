@@ -1,6 +1,6 @@
 ## Statistical Results Analysis
 
-Plaintext Summary: https://ptpb.pw/9vC6
+Plaintext Summary: https://ptpb.pw/r4rC
 
 Formatted results and python script for calculation: https://ptpb.pw/0wWQ.xz
 
