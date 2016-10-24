@@ -1,9 +1,3 @@
-## Statistical Results Analysis
-
-Plaintext Summary: https://ptpb.pw/r4rC
-
-Formatted results and python script for calculation: https://ptpb.pw/0wWQ.xz
-
 ## Consolidated Benchmark Results
 
 Commands for getting useful results can be found in results/RESULTS.rst
