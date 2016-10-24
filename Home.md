@@ -1,8 +1,8 @@
 ## Statistical Results Analysis
 
-Plaintext Summary: https://ptpb.pw/lIJ8
+Plaintext Summary: https://ptpb.pw/9vC6
 
-Formatted results and python script for calculation: https://ptpb.pw/XKTg.xz
+Formatted results and python script for calculation: https://ptpb.pw/cIf0
 
 ## Consolidated Benchmark Results
 
